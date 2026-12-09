@@ -39,5 +39,5 @@ Files: the four jars, `cf-images/realtides-logo.png` (512x512), `cf-images/realt
 - realtides-1.0.0-mc1.20.1.jar: `c0fea569682e4ba27823f2cb067bb34fc4d3516ad63432325adaeee1aa8f7da5`
 - realtides-1.0.0-mc1.21.1.jar: `f34e6eda8c2c2b2216dcc418a3dbe024874f287ebfc245bb166404e90bb8ef69`
 - realtides-1.0.0-mc26.2.jar: `6869bd1f8a6a84025553bbb1ee1d0cb05261f362b98b023dff47531e3e634a4b`
-- cf-images/realtides-logo.png: `48e03e89161552c100214f84e7a1c2674b60bd5f2bf7c019c9fe54a8014eb7c9`
+- cf-images/realtides-logo.png: `a8485fbd71db045e0f039a667c81c2229ca5512bd602f159b850776fd7389b81`
 - cf-images/realtides-recipe.png: `ef04ca1fdbed04acb33451a23f73bdb5546e0040a8edebb77fc23c433385bbb7`
